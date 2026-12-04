@@ -1,0 +1,1 @@
+{"dependencies":{"@neteasecloudmusicapienhanced/api":"^4.41.1"},"description":"黄白助手点歌接口, 用自己的网易云账号, 部署到 Vercel 免费版","name":"hb-music-vercel","version":"1.0.0"}
